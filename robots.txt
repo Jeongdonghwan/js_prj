@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /*?_rsc=
+Disallow: /*/index.txt
+
+Host: https://kfcrc.kr
+Sitemap: https://kfcrc.kr/sitemap.xml
